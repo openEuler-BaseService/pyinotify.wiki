@@ -8,9 +8,9 @@ Since the upstream community has not responded to issues, resolved issues, or in
 
 First, we will analyze issues and PRs in the original upstream community and incorporate them into the warehouse. Then we will identify some actual application scenarios and enhance test cases for weak links.
 
-当社区积累足够多的改动时，我们将适时release新的版本，每两个版本之前的时间间隔大约为半年。
+当社区积累足够多的改动时，我们将适时release新的版本，每两个版本之前的时间间隔大约为1年。
 
-When the community accumulates enough changes, we will release the new version in due time. The interval between two versions is about half a year.
+When the community accumulates enough changes, we will release the new version in due time. The interval between two versions is about one year.
 
 在release版本之前我们将针对性的做一些测试，以保证版本功能。
 
